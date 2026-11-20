@@ -1,0 +1,41 @@
+{
+  "_howto": "Add a promo: copy any entry in 'promos', set brand, headline, linkId (the 'Link ID in CJ' column), start/end (YYYY-MM-DD), category, and the blog posts it should appear in. Then run: node build-deals.mjs. Expired promos disappear automatically on the next build (and hide themselves in the browser right away).",
+  "cjPublisherId": "101749812",
+  "updated": "2026-11-20",
+  "brands": [
+    { "name": "DICK'S Sporting Goods", "linkId": "17036240", "category": "Sports & Fitness", "blurb": "Athletic shoes, apparel, golf, fitness equipment, and team fan gear." },
+    { "name": "Pelican", "linkId": "15907522", "category": "Outdoor", "blurb": "Nearly indestructible coolers, drinkware, cases, and travel gear." },
+    { "name": "Coleman", "linkId": "15201736", "category": "Outdoor", "blurb": "Tents, camp stoves, lanterns, and coolers for family camping." },
+    { "name": "Marmot", "linkId": "13876409", "category": "Outdoor", "blurb": "Technical jackets, sleeping bags, and outdoor apparel." },
+    { "name": "Rocky Boots", "linkId": "15428055", "category": "Outdoor", "blurb": "Work, hunting, and hiking boots built for rough terrain." },
+    { "name": "TIKI Brand", "linkId": "15285248", "category": "Outdoor", "blurb": "Smokeless fire pits, torches, and backyard ambiance." },
+    { "name": "ALLPOWERS", "linkId": "17222097", "category": "Power", "blurb": "Portable power stations and solar generators for camping and backup power." },
+    { "name": "VEVOR", "linkId": "15465606", "category": "Tools & Home", "blurb": "Budget-friendly tools, shop equipment, ice makers, and pizza ovens." },
+    { "name": "Mowrator", "linkId": "17264624", "category": "Lawn & Garden", "blurb": "Remote-control and robotic electric lawn mowers." },
+    { "name": "Garvee", "linkId": "17001820", "category": "Lawn & Garden", "blurb": "Electric pressure washers and outdoor power equipment." },
+    { "name": "Erommy", "linkId": "17250714", "category": "Home", "blurb": "Patio furniture sets and outdoor living." },
+    { "name": "SteelSeries", "linkId": "17054069", "category": "Gaming", "blurb": "Gaming headsets, keyboards, and mice." },
+    { "name": "soundcore", "linkId": "17024105", "category": "Audio", "blurb": "Anker's earbuds, headphones, and Bluetooth speakers." },
+    { "name": "LG", "linkId": "15274760", "domain": "www.anrdoezrs.net", "category": "Electronics", "blurb": "OLED TVs, monitors, and home appliances." }
+  ],
+  "promos": [
+    { "id": "dicks-clearance", "brand": "DICK'S Sporting Goods", "headline": "Up to 70% Off Select Clearance Styles", "linkId": "17391997", "start": "2026-11-16", "end": "2026-11-22", "category": "Apparel",
+      "posts": ["best-hiking-boots-2026", "best-trail-running-shoes-2026", "best-base-layers-2026"] },
+    { "id": "dicks-mens", "brand": "DICK'S Sporting Goods", "headline": "Up to 40% Off Select Men's Clothing & Shoes", "linkId": "17392004", "start": "2026-11-16", "end": "2026-11-22", "category": "Apparel",
+      "posts": ["best-gifts-for-him-2026", "best-stocking-stuffers-for-men-2026"] },
+    { "id": "dicks-womens", "brand": "DICK'S Sporting Goods", "headline": "Up to 40% Off Select Women's Clothing & Shoes", "linkId": "17392008", "start": "2026-11-16", "end": "2026-11-22", "category": "Apparel",
+      "posts": ["best-gifts-for-her-2026", "best-gifts-for-mom-2026"] },
+    { "id": "dicks-kids", "brand": "DICK'S Sporting Goods", "headline": "Up to 40% Off Select Kids' Clothing & Shoes", "linkId": "17392019", "start": "2026-11-16", "end": "2026-11-22", "category": "Apparel",
+      "posts": ["best-gifts-for-kids-2026"] },
+    { "id": "dicks-drinkware", "brand": "DICK'S Sporting Goods", "headline": "Up to 50% Off Select Drinkware", "linkId": "17392048", "start": "2026-11-16", "end": "2026-11-22", "category": "Drinkware",
+      "posts": ["best-insulated-water-bottles-2026", "best-reusable-water-bottles-2026"] },
+    { "id": "dicks-fan-shop", "brand": "DICK'S Sporting Goods", "headline": "Up to 50% Off Select Fan Shop Gear", "linkId": "17392051", "start": "2026-11-16", "end": "2026-11-22", "category": "Fan Gear",
+      "posts": ["best-football-tailgate-gear-2026"] },
+    { "id": "dicks-golf-equipment", "brand": "DICK'S Sporting Goods", "headline": "Up to 50% Off Select Golf Equipment", "linkId": "17392054", "start": "2026-11-16", "end": "2026-11-22", "category": "Golf",
+      "posts": ["best-gifts-for-golfers-2026", "best-golf-rangefinders-2026"] },
+    { "id": "dicks-golf-clothing", "brand": "DICK'S Sporting Goods", "headline": "Up to 50% Off Select Golf Clothing", "linkId": "17392057", "start": "2026-11-16", "end": "2026-11-22", "category": "Golf",
+      "posts": ["best-gifts-for-golfers-2026"] },
+    { "id": "dicks-golf-shoes", "brand": "DICK'S Sporting Goods", "headline": "Up to 50% Off Select Golf Shoes", "linkId": "17392064", "start": "2026-11-16", "end": "2026-11-22", "category": "Golf",
+      "posts": ["best-gifts-for-golfers-2026"] }
+  ]
+}
