@@ -7,3 +7,6 @@ temporary screenshots/
 # Node
 node_modules/
 __pycache__/
+
+# Local-only tools (Amazon link checker results)
+_tools/
