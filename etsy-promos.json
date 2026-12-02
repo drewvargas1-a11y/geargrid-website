@@ -1,0 +1,28 @@
+{
+  "_howto": "Each promo adds a 'From our shop' box to the listed posts. Edit, then run: node build-etsy-promos.mjs. Remove a promo (or a post from its list) and re-run to take boxes down.",
+  "shopUrl": "https://www.etsy.com/shop/TheGridAndGlow",
+  "promos": [
+    {
+      "id": "camping-checklist",
+      "url": "https://www.etsy.com/listing/4630730678/camping-checklist-pdf-printable-packing",
+      "image": "/images/etsy/camping-checklist-cover.jpg",
+      "title": "Camping Packing Checklist (Printable PDF)",
+      "blurb": "Never forget the tent stakes again: a 10-page printable with a trip planner, 3-day meal planner, and 180+ checklist items organized by category.",
+      "price": "$9",
+      "posts": [
+        "best-camping-tent-beginners-2026",
+        "best-camping-stoves-2026",
+        "best-camping-coolers-2026",
+        "best-camping-lanterns-2026",
+        "best-camping-hammocks-2026",
+        "best-camping-sleeping-pads-2026",
+        "best-backpacking-sleeping-bags-2026",
+        "best-headlamps-2026",
+        "best-hiking-boots-2026",
+        "best-portable-water-filters-2026",
+        "best-gifts-for-campers-2026",
+        "best-gifts-for-hikers-2026"
+      ]
+    }
+  ]
+}
