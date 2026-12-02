@@ -23,6 +23,30 @@
         "best-gifts-for-campers-2026",
         "best-gifts-for-hikers-2026"
       ]
+    },
+    {
+      "id": "smart-home-kit",
+      "url": "https://www.etsy.com/listing/4630778297/smart-home-starter-guide-pdf-2026-budget",
+      "image": "/images/etsy/smart-home-starter-kit-cover.jpg",
+      "title": "The Smart Home Starter Kit (PDF Guide)",
+      "blurb": "Build a smart home from zero in the right order: pick an ecosystem, then plugs, lighting, security, and sensors. 9 pages with a printable setup budget planner.",
+      "price": "$12",
+      "posts": [
+        "alexa-vs-google-home-2026",
+        "best-smart-plugs-2026",
+        "best-smart-bulbs-2026",
+        "best-smart-lighting-2026",
+        "best-smart-light-strips-2026",
+        "best-smart-switches-2026",
+        "best-smart-speakers-2026",
+        "best-smart-displays-2026",
+        "best-smart-home-hubs-2026",
+        "best-smart-thermostats-2026",
+        "best-smart-locks-2026",
+        "best-video-doorbells-2026",
+        "best-home-security-cameras-2026",
+        "best-smart-home-gifts-2026"
+      ]
     }
   ]
 }
