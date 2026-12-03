@@ -10,3 +10,4 @@ __pycache__/
 
 # Local-only tools (Amazon link checker results)
 _tools/
+*.icloud
